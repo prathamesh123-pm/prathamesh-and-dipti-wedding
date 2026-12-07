@@ -1,0 +1,354 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Cormorant Garamond", "Noto Sans Devanagari", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-weight: 500;
+    background-color: #F6FBF8;
+    color: #05291E;
+  }
+
+  html.dark {
+    background-color: #042018;
+    color: #F3FAF6;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Bold, High-Contrast Gold Foil Typography */
+.gold-foil {
+  background: linear-gradient(
+    115deg,
+    #523504 0%,
+    #875D0B 24%,
+    #BD8B1E 45%,
+    #DFB448 52%,
+    #9A6C12 64%,
+    #6B4806 84%,
+    #523504 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 700;
+  animation: goldShine 6s linear infinite;
+  filter: drop-shadow(0 1px 1px rgba(5, 41, 30, 0.18));
+}
+
+.dark .gold-foil {
+  background: linear-gradient(
+    115deg,
+    #E2B94D 0%,
+    #FCE99F 30%,
+    #FFFDF0 50%,
+    #F5D778 72%,
+    #E2B94D 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 700;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45));
+}
+
+.gold-emboss {
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.5),
+    0 2px 6px rgba(82, 53, 4, 0.16);
+}
+
+.dark .gold-emboss {
+  text-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.65),
+    0 0 18px rgba(245, 220, 139, 0.25);
+}
+
+@keyframes goldShine {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 220% center;
+  }
+}
+
+/* Nature & Scenery Animations */
+@keyframes swayGentle {
+  0%, 100% {
+    transform: rotate(-1.6deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(1.8deg) translateY(3px);
+  }
+}
+
+@keyframes swayReverse {
+  0%, 100% {
+    transform: rotate(1.6deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(-1.8deg) translateY(3px);
+  }
+}
+
+@keyframes cloudDrift {
+  0% {
+    transform: translateX(-12%);
+  }
+  50% {
+    transform: translateX(8%);
+  }
+  100% {
+    transform: translateX(-12%);
+  }
+}
+
+@keyframes sunRayPulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.04) rotate(1.5deg);
+  }
+}
+
+@keyframes butterflyWing {
+  0%, 100% {
+    transform: scaleX(1) scaleY(1);
+  }
+  50% {
+    transform: scaleX(0.32) scaleY(0.95);
+  }
+}
+
+@keyframes butterflyGlideA {
+  0% {
+    transform: translate3d(-10vw, 18vh, 0) rotate(8deg);
+  }
+  25% {
+    transform: translate3d(28vw, 10vh, 0) rotate(-6deg);
+  }
+  50% {
+    transform: translate3d(64vw, 22vh, 0) rotate(10deg);
+  }
+  75% {
+    transform: translate3d(88vw, 12vh, 0) rotate(-8deg);
+  }
+  100% {
+    transform: translate3d(112vw, 18vh, 0) rotate(6deg);
+  }
+}
+
+@keyframes butterflyGlideB {
+  0% {
+    transform: translate3d(110vw, 42vh, 0) rotate(-10deg) scaleX(-1);
+  }
+  30% {
+    transform: translate3d(72vw, 32vh, 0) rotate(6deg) scaleX(-1);
+  }
+  65% {
+    transform: translate3d(34vw, 46vh, 0) rotate(-8deg) scaleX(-1);
+  }
+  100% {
+    transform: translate3d(-14vw, 36vh, 0) rotate(5deg) scaleX(-1);
+  }
+}
+
+@keyframes birdSoar {
+  0% {
+    transform: translate3d(-15vw, 14vh, 0) scale(0.85);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.75;
+  }
+  50% {
+    transform: translate3d(45vw, 7vh, 0) scale(1);
+    opacity: 0.85;
+  }
+  90% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate3d(112vw, 11vh, 0) scale(0.8);
+    opacity: 0;
+  }
+}
+
+@keyframes birdFlap {
+  0%, 100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(-0.55);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes glowBreath {
+  0%, 100% {
+    box-shadow: 0 6px 24px rgba(197, 155, 59, 0.25), 0 0 0 0 rgba(197, 155, 59, 0.28);
+  }
+  50% {
+    box-shadow: 0 10px 34px rgba(197, 155, 59, 0.45), 0 0 0 8px rgba(197, 155, 59, 0);
+  }
+}
+
+.animate-sway {
+  animation: swayGentle 6.5s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+.animate-sway-reverse {
+  animation: swayReverse 7.2s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+.animate-cloud {
+  animation: cloudDrift 28s ease-in-out infinite;
+}
+
+.animate-sunray {
+  animation: sunRayPulse 9s ease-in-out infinite;
+}
+
+.animate-wing {
+  animation: butterflyWing 0.26s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-butterfly-a {
+  animation: butterflyGlideA 24s linear infinite;
+}
+
+.animate-butterfly-b {
+  animation: butterflyGlideB 29s linear infinite;
+}
+
+.animate-bird-soar {
+  animation: birdSoar 22s linear infinite;
+}
+
+.animate-bird-flap {
+  animation: birdFlap 0.45s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+.animate-glow-gold {
+  animation: glowBreath 2.8s ease-in-out infinite;
+}
+
+/* Luxury Editorial Parchment & Glass Surfaces */
+.glass-emerald {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(247, 252, 249, 0.93) 55%,
+    rgba(240, 250, 245, 0.95) 100%
+  );
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(180, 135, 35, 0.5);
+  box-shadow:
+    0 24px 60px -18px rgba(6, 78, 59, 0.18),
+    0 0 0 1px rgba(255, 255, 255, 0.85) inset;
+}
+
+.dark .glass-emerald {
+  background: linear-gradient(
+    145deg,
+    rgba(6, 45, 34, 0.92) 0%,
+    rgba(4, 32, 24, 0.95) 100%
+  );
+  border: 1px solid rgba(232, 198, 106, 0.42);
+  box-shadow:
+    0 26px 64px -18px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(232, 198, 106, 0.16) inset;
+}
+
+/* Embossed Silk-Paper Subtle Pattern */
+.royal-paper-pattern {
+  background-image:
+    radial-gradient(rgba(197, 155, 59, 0.08) 1px, transparent 1px),
+    radial-gradient(rgba(6, 95, 70, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Gilded Page Stack Edge for 3D Book */
+.book-page-edges {
+  background: repeating-linear-gradient(
+    90deg,
+    #fffdf7 0px,
+    #fffdf7 2px,
+    #e5c97b 2px,
+    #e5c97b 3px
+  );
+}
+
+.book-perspective {
+  perspective: 2200px;
+}
+
+.book-cover-3d {
+  transform-style: preserve-3d;
+  transform-origin: left center;
+  transition: transform 1.25s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+}
+
+.book-cover-3d.is-open {
+  transform: rotateY(-162deg);
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #065F46 !important;
+  }
+}
