@@ -51,7 +51,7 @@ export default function CountdownScreen({
     text: 'Shubh Vivah: Prathamesh More & Dipti Sadashive',
     dates: '20261227T043000Z/20261227T113000Z',
     details:
-      'Haldi Ceremony at 10:00 AM followed by Sacred Pheras at 12:15 PM. Warmly invited by More & Sadashive Families.',
+      'Haldi Ceremony at 10:00 AM followed by Wedding Ceremony at 12:15 PM. Warmly invited by More & Sadashive Families.',
     location: `${WEDDING_DETAILS.venueFull.en} (${WEDDING_DETAILS.mapsShortUrl})`,
   });
   const googleCalendarUrl = `https://calendar.google.com/calendar/render?${gcalParams.toString()}`;
@@ -64,8 +64,8 @@ export default function CountdownScreen({
       'BEGIN:VEVENT',
       'DTSTART:20261227T043000Z',
       'DTEND:20261227T113000Z',
-      'SUMMARY:Shubh Vivah — Prathamesh More & Dipti Sadashive',
-      'DESCRIPTION:Haldi 10:00 AM | Pheras 12:15 PM',
+      'SUMMARY:Shubh Vivah — Prathamesh Ajit More & Dipti Sadashive',
+      'DESCRIPTION:Haldi 10:00 AM | Wedding 12:15 PM',
       `LOCATION:${WEDDING_DETAILS.venueFull.en}`,
       'END:VEVENT',
       'END:VCALENDAR',

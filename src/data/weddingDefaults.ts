@@ -9,7 +9,7 @@ export const ASSETS = {
 export const WEDDING_DETAILS: WeddingDetails = {
   sanskritHeader: '|| शुभ विवाह ||',
   groomName: {
-    en: 'PRATHAMESH MORE',
+    en: 'PRATHAMESH AJIT MORE',
     mr: 'चि. प्रथमेश अजित मोरे',
   },
   groomParentsLine1: {
@@ -93,8 +93,8 @@ export const FESTIVITIES: FestivityEvent[] = [
   {
     id: 'pheras',
     name: {
-      en: 'Shubh Vivah & Pheras',
-      mr: 'शुभ विवाह व सप्तपदी',
+      en: 'Shubh Vivah & Wedding',
+      mr: 'शुभ विवाह सोहळा',
     },
     subtitle: {
       en: 'The Sacred Wedding Union',
@@ -136,14 +136,14 @@ export const UI_LABELS = {
     welcomeQuote:
       '“Together with our families, we joyfully invite you to grace our Shubh Vivah, share in sacred traditions, and bless our journey into forever.”',
     haldiPrefix: 'Haldi',
-    pherasPrefix: 'Pheras',
+    pherasPrefix: 'Wedding',
     royalProclamation: 'Royal Proclamation',
     saveTheDate: 'Save The Date',
     scrollUnrolled: 'The golden proclamation scroll is unrolled',
     scrollPullHint: 'Pull or tap the hanging golden tassel to unroll the scroll',
     scrollHeader: 'Shubh Vivah Patrika',
     auspiciousDate: 'Auspicious Wedding Date',
-    sacredPheras: 'Sacred Pheras',
+    sacredPheras: 'Wedding Time',
     weddingVenue: 'Wedding Venue',
     pullTassel: 'Pull Tassel Down to Unroll',
     rollUpTassel: 'Tap Tassel to Roll Up',
@@ -186,14 +186,14 @@ export const UI_LABELS = {
     welcomeQuote:
       '“आमच्या कुटुंबातर्फे आपल्याला शुभविवाह सोहळ्यास सस्नेह निमंत्रण. आपली स्नेहपूर्ण उपस्थिती आणि शुभाशीर्वाद आमच्यासाठी अत्यंत मोलाचे आहेत.”',
     haldiPrefix: 'हळद',
-    pherasPrefix: 'सप्तपदी',
+    pherasPrefix: 'शुभ विवाह',
     royalProclamation: 'मंगल निमंत्रण',
     saveTheDate: 'तारीख जतन करा',
     scrollUnrolled: 'मंगल निमंत्रण पत्रिका उघडली आहे',
     scrollPullHint: 'निमंत्रण पत्रिका उघडण्यासाठी खालील सोनेरी गोंडा ओढा किंवा दाबा',
     scrollHeader: 'शुभ विवाह पत्रिका',
     auspiciousDate: 'शुभ विवाह दिनांक',
-    sacredPheras: 'शुभ मुहूर्त (सप्तपदी)',
+    sacredPheras: 'शुभ विवाह वेळ',
     weddingVenue: 'विवाह स्थळ',
     pullTassel: 'पत्रिका उघडण्यासाठी गोंडा खाली ओढा',
     rollUpTassel: 'पत्रिका बंद करण्यासाठी येथे दाबा',
